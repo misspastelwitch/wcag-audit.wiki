@@ -4,7 +4,7 @@
 * 1. Links do not have a discernible name
 * 1. Heading elements are not in a sequentially-descending order
 * 1. <frame> or <iframe> elements do not have a title
-* 1. List items (<li>) are not contained within <ul>, <ol>, <menu> parent elements.
+* 1. List items (< li >) are not contained within < ul >, < ol >, < menu > parent elements.
 
 # Uitvindingen van handmatige testen:
 
