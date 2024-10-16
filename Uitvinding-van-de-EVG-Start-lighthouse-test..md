@@ -1,3 +1,6 @@
+# Accessibility score: 82
+
+
 # Uitvindingen van de Lighthouse test die ik heb uitgevoert met de evgstart.nl:
 
 * 1. Background and foreground colors do not have a sufficient contrast ratio.
